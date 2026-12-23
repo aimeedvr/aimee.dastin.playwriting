@@ -10,7 +10,7 @@
     --body-font: 'Lora', serif;
 }
 
-* {
+*, *::before, *::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -350,6 +350,65 @@ footer {
 }
 
 /* --- PRESS & REVIEWS STYLES --- */
+.press-feature {
+    background-color: #F4FAFA;
+    border: 1px solid var(--pale-mint);
+    border-left: 4px solid var(--ice-blue);
+    padding: 36px 40px;
+    margin-bottom: 36px;
+    box-shadow: 0 4px 12px rgba(78, 96, 104, 0.04);
+}
+
+.press-feature-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.tag-ice {
+    font-family: var(--header-font);
+    font-size: 0.8rem;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-weight: 700;
+    background-color: var(--ice-blue);
+    color: var(--slate-grey);
+}
+
+.press-date {
+    font-family: var(--header-font);
+    font-size: 0.85rem;
+    color: var(--muted-rose);
+}
+
+.press-feature h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.press-feature-summary {
+    font-size: 1.08rem;
+    margin-bottom: 18px;
+    max-width: 72ch;
+}
+
+.press-link {
+    display: inline-block;
+    font-family: var(--header-font);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--slate-grey);
+    text-decoration: none;
+    border-bottom: 2px solid var(--ice-blue);
+    padding-bottom: 2px;
+}
+
+.press-link:hover {
+    color: var(--muted-rose);
+    border-bottom-color: var(--muted-rose);
+}
+
 .press-section {
     background-color: var(--white);
     border-top: 1px solid var(--pale-mint);
